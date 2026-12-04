@@ -17,7 +17,8 @@ Gant instrumenté qui traduit des postures de la main en messages. Chaque doigt 
 - 5 capteurs de flexion (un par doigt) avec résistances de rappel (pont diviseur)
 - IMU MPU6050 (I2C : SDA = GPIO 21, SCL = GPIO 22)
 
-## Branchements (à adapter à ton montage)
+## Branchements 
+
 
 | Élément | Broche ESP32 |
 |---|---|
@@ -36,14 +37,12 @@ Gant instrumenté qui traduit des postures de la main en messages. Chaque doigt 
 4. Au démarrage, ouvrir et fermer la main pendant 6 secondes : le programme mesure le minimum et le maximum de chaque doigt et place les seuils.
 5. Plier un doigt, main levée ou baissée : le message s'affiche.
 
-## Statut du projet
+## Statut du projet:
 
-Mettre à jour cette liste avec l'état réel :
+- [x] Lecture des 5 capteurs de flexion et calibration des seuils
+- [x] Anti-rebond et hystérésis
+- [x] Intégration de l'IMU 
 
-- [ ] Lecture des 5 capteurs de flexion et calibration des seuils
-- [ ] Anti-rebond et hystérésis
-- [ ] Intégration de l'IMU comme condition d'activation
-- [ ] Tests chiffrés (nombre de messages corrects sur N essais)
 
 ## Limites connues
 
