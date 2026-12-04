@@ -1,4 +1,4 @@
-# Gant de traduction de la langue des signes
+# Gant de traduction des gestes
 
 Gant instrumenté qui traduit des postures de la main en messages. Chaque doigt porte un capteur de flexion lu par un ESP32 ; une centrale inertielle (IMU) donne l'orientation de la main et sert de condition d'activation.
 
